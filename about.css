@@ -1,0 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e9e8d4;
+  font-family: 'Courier New', monospace;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Section utama */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 15%;
+}
+
+.image-container img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 15px;
+  margin-bottom: 60px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Layout teks */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  gap: 40px;
+}
+
+.about-title {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-title h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  color: #333;
+  text-align: justify;
+}
+
+/* Tombol Back to Top */
+#backToTop {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+  opacity: 1;
+  background: #333;
+  transform: scale(1.05);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-title h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+  }
+}

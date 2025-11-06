@@ -1,0 +1,483 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+}
+
+.logo-img {
+    width: 40px;
+    filter: invert(1);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #fff;
+}
+
+/* Hero section */
+.hero {
+    position: relative;
+    height: 100vh;
+    background: url(https://pbs.twimg.com/amplify_video_thumb/1958586212324667392/img/P3icDMEZxxMe47tk.jpg) center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(20, 20, 20, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #f0f0f0;
+}
+.hero p {
+    font-size: 25px;
+    color: white;
+}
+
+.date {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    color: #e0e0e0;
+}
+
+.place {
+    margin-top: 8px;
+    font-size: 1rem;
+    color: #aaa;
+}
+
+.social img {
+    width: 22px;
+    filter: invert(1);
+    transition: 0.3s;
+}
+
+.social img:hover {
+    transform: scale(1.1);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e9e8d4;
+  font-family: 'Courier New', monospace;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Section utama */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 15%;
+}
+
+.image-container img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 15px;
+  margin-bottom: 60px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Layout teks */
+.about-content {
+  display: flex;
+  flex-direction: column;  /* ubah jadi vertikal */
+  justify-content: center; /* ratakan secara vertikal */
+  align-items: center;     /* ratakan secara horizontal */
+  text-align: center;      /* teks di tengah */
+  width: 100%;
+  gap: 20px;               /* jarak antar elemen */
+  min-height: 100vh;       /* agar berada di tengah layar */
+  padding: 40px 20px;
+}
+
+.about-title {
+  max-width: 800px; /* batasi lebar agar tidak kepanjangan */
+}
+
+.about-title h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+.about-text h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+.about-text h3 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.about-text {
+  max-width: 800px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  color: #333;
+  text-align: center; /* ubah justify ke center */
+  line-height: 1.6;
+}
+
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+#backToTop.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#backToTop:hover {
+  opacity: 1;
+  background: #333;
+  transform: scale(1.05);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-title h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+  }
+}
+body {
+  margin: 0;
+  background-color: #e9e8d4;
+  font-family: 'Courier New', monospace;
+  color: #111;
+}
+
+/* Container utama */
+.ticket-section {
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ticket-container {
+  background-color: #5b35e5;
+  border-radius: 20px;
+  padding: 60px 40px;
+  max-width: 1100px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.ticket-title {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.ticket-subtitle {
+  font-size: 1rem;
+  color: #ddd;
+  margin-bottom: 40px;
+}
+
+/* Kartu tiket */
+.ticket-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.ticket-card {
+  background-color: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 280px;
+  position: relative;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.ticket-card:hover {
+  transform: translateY(-8px);
+}
+
+.ticket-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Status lingkaran */
+.status {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ff5c5c;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.status.soldout {
+  background: #a8d9d2;
+  color: #111;
+}
+
+.status.available {
+  background: #f15c3e;
+}
+
+.ticket-info {
+  padding: 20px;
+}
+
+.ticket-info h2 {
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.price {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+/* Tombol */
+.btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-family: 'Courier New', monospace;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn.active {
+  background: #f3f3f3;
+  color: #111;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #555;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .ticket-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ticket-card {
+    width: 90%;
+  }
+}
+
+/* Warna dasar halaman */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New', monospace;
+  background-color: #e6e6ce;
+}
+
+/* Bagian lokasi */
+.lokasi-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.lokasi-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e1e1e;
+  color: #fff;
+  border-radius: 15px;
+  padding: 40px 60px;
+  width: 80%;
+  max-width: 900px;
+  gap: 40px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Teks lokasi */
+.lokasi-text h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.lokasi-text p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* Map */
+.lokasi-map iframe {
+  border-radius: 10px;
+  border: none;
+  width: 380px;
+  height: 280px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .lokasi-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+
+  .lokasi-map iframe {
+    width: 100%;
+    height: 250px;
+  }
+}
+h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+}
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin: 60px auto;
+    max-width: 1200px;
+}
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+}
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+ FOOTER STYLE 
+.footer  {
+  background: rgba(20, 20, 20, 0.6); 
+  background-color: black;
+  font-family: 'VT323', monospace; 
+  text-align: left;
+  padding: 20px 30px; 
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  
+}
+
+.footer .footer-text {
+  line-height: 1.2;
+  font-size: 1rem; 
+  margin-bottom: 20px;
+}
+
+.footer .copyright {
+  font-size: 0.9rem;
+  border-top: 1px solid #333;
+  padding-top: 8px;
+  color: #e8e8e8;
+}
+

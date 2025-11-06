@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perunggu Band</title>
+  <link rel="stylesheet" href="regis.css">
+  <link rel="icon" href="favicon.ico">
+
+</head>
+<body>
+     <!-- Navigation -->
+      <link rel="stylesheet" href="uts.css">
+    <header class="navbar">
+        <div class="logo">
+            <img src="PERUNGGU_Logogram_1-BW-2.webp" alt="Logo Perunggu" class="logo-img">
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="tiket.html">Get Your Ticket</a></li>
+                <li><a href="lokasi.html">Location</a></li>
+                <li><a href="merch.html">Official Merchandise</a></li>
+                <li><a href="galeri.html">Galerry</a></li>
+                <li><a href="regis.html">Registration and Contact</a></li>
+            </ul>
+        </nav>
+        <div class="social">
+            <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1000px-Instagram_logo_2022.svg.png" alt="Instagram"></a>
+        </div>
+    </header>
+    <br>
+    <br>
+    <br>
+    <br>
+
+
+  <section class="message-section">
+    <div class="form-container">
+      <h1>Registration Form</h1>
+      <p>Daftarkan dirimu untuk menjadi bagian dari event dan komunitas musik Band Perunggu!</p>
+
+      <form>
+        <label for="nama">Nama *</label>
+        <input type="text" id="nama" name="nama" placeholder="Tulis nama kamu..." required>
+        <label for="alamat email">Alamat email *</label>
+        <input type="text" id="nama" name="nama" placeholder="tulis alamt email kamu..." required>
+
+        <label for="pesan">Alasan Bergabung Merunggu*</label>
+        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis alasanmu di sini..." required></textarea>
+        <button type="submit">Kirim </button>
+      </form>
+    </div>
+  </section>
+    <!-- ===== JAVASCRIPT (optional alert) ===== -->
+  <script>
+    const form = document.querySelector(".message-section");
+    form.addEventListener("submit", (e) => {e.preventDefault();
+        alert("Pesan kamu sudah terkirim terimakasih!");
+      form.reset();
+    });
+  </script>
+
+  <section class="contact-section">
+    <div class="contact-container">
+      <h2>Hubungi Kami</h2>
+      <p>Kami senang mendengar pesan dan dukunganmu. Hubungi Band Perunggu melalui kontak berikut:</p>
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <h3>📞 Telepon</h3>
+          <p><a href="tel:+6281234567890">+62 812-3456-7890</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h3>📧 Email</h3>
+          <p><a href="mailto:perunggu.band@gmail.com">perunggu.band@gmail.com</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h3> <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1000px-Instagram_logo_2022.svg.png" alt="Instagram"></a></a>Instagram</h3>
+          <p><a href="https://www.instagram.com/perunggu_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">@perunggu</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+   <!-- Footer Section -->
+    <link rel="stylesheet" href="uts.css">
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2025 Perunggu</p>
+            <p>Design by Air Langga Wijaya</p> <a href="http://localhost/latihan_airlangga/tugas_airlangga/home.html">Officil Website</a>
+            
+        </div>
+    </footer>
+
+
+</body>
+</html>
